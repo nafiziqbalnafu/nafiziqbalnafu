@@ -28,4 +28,4 @@ My web presence and home for the projects I'm building: [nexdiv.online](https://
 ## Contact
 
 - 🌐 Website: [https://www.nexdiv.online](https://www.nexdiv.online)
-- 🐙 GitHub: [@fztech166-rgb](https://github.com/fztech166-rgb)
+- 🐙 GitHub: [@nafiziqbalnafu](https://github.com/nafiziqbalnafu)
