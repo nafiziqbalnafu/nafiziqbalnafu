@@ -1,68 +1,80 @@
 <p align="center">
-  <img src="./banner.webp" alt="Nafiz Iqbal — building Mukhostho AI & NexDiv" width="100%" />
+  <img src="./banner.webp" alt="Nafiz Iqbal — Mukhostho AI & NexDiv" width="100%" />
 </p>
 
-<h1 align="center">Hi, I'm Nafiz Iqbal 👋</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Class 12 student · Building Mukhostho AI & NexDiv · Bangladesh</strong>
-</p>
+# ⚡ Nafiz Iqbal
 
-<p align="center">
-  <a href="https://www.nexdiv.online"><img src="https://img.shields.io/badge/NexDiv-nexdiv.online-FACC15?style=for-the-badge&logo=googlechrome&logoColor=0369A1" alt="NexDiv website" /></a>
-  <a href="https://tsccharghat.rajshahi.gov.bd"><img src="https://img.shields.io/badge/College-Charghat%20Govt%20Technical-0369A1?style=for-the-badge&logo=googlescholar&logoColor=FACC15" alt="College website" /></a>
-  <img src="https://img.shields.io/badge/Bangladesh-Rajshahi-075985?style=for-the-badge&logo=googlemaps&logoColor=FACC15" alt="Rajshahi, Bangladesh" />
-</p>
+### Class 12 student · Builder · Bangladesh 🇧🇩
+
+**Building Mukhostho AI & NexDiv — practical tools for Bangladeshi students.**
+
+[![NexDiv](https://img.shields.io/badge/NexDiv-nexdiv.online-FACC15?style=for-the-badge&labelColor=0369A1)](https://www.nexdiv.online)
+[![College](https://img.shields.io/badge/College-Charghat_Govt_Technical-0369A1?style=for-the-badge&labelColor=FACC15)](https://tsccharghat.rajshahi.gov.bd)
+![Location](https://img.shields.io/badge/Bagha-Rajshahi,_Bangladesh-075985?style=for-the-badge&labelColor=FACC15)
+
+</div>
 
 ---
 
-## 🟡 About me
+## 🟡 Who I am
 
-I'm a student developer from **Bagha, Rajshahi, Bangladesh**, building practical web and Android products for students.
+> A student developer from **Bagha, Rajshahi, Bangladesh**, turning ideas into web and Android products that help students focus, learn, and grow.
 
-- 🎓 Class 12 student
-- 💻 Web & Android developer
-- 🌱 Focused on useful tools for Bangladeshi students
-- 🚀 Currently building **Mukhostho AI** and **NexDiv**
+| | |
+|---|---|
+| 🎓 **Studying** | Class 12 |
+| 🏫 **College** | [Charghat Government Technical School and College](https://tsccharghat.rajshahi.gov.bd) |
+| 📍 **College address** | Charghat Government Technical School and College, Charghat, Rajshahi, Bangladesh |
+| 💻 **Building** | Web & Android products |
+| 🚀 **Now** | Mukhostho AI · NexDiv |
 
 ## 🔵 Education
 
-### [Charghat Government Technical School and College](https://tsccharghat.rajshahi.gov.bd)
+<div align="center">
 
-📍 **Charghat Government Technical School and College, Charghat, Rajshahi, Bangladesh**  
-🌐 Official website: [https://tsccharghat.rajshahi.gov.bd](https://tsccharghat.rajshahi.gov.bd)
+### 🏫 [Charghat Government Technical School and College](https://tsccharghat.rajshahi.gov.bd)
 
-## 🟡 Projects
+**Charghat Government Technical School and College, Charghat, Rajshahi, Bangladesh**
+
+[![Official website](https://img.shields.io/badge/Official_Website-tsccharghat.rajshahi.gov.bd-FACC15?style=for-the-badge&logo=googlechrome&logoColor=0369A1&labelColor=0369A1)](https://tsccharghat.rajshahi.gov.bd)
+
+</div>
+
+## 🟡 What I'm building
 
 ### 📚 Mukhostho AI
-A focus app for Bangladeshi students, designed to help students stay focused and make better use of their study time.
+**A focus app for Bangladeshi students** — designed to help students stay focused and make better use of their study time.
 
-<p>
-  <img src="https://img.shields.io/badge/Focus%20App-For%20Students-FACC15?style=flat-square&logoColor=0369A1" alt="Focus app for students" />
-  <img src="https://img.shields.io/badge/Status-Building-0369A1?style=flat-square&logoColor=FACC15" alt="Status: building" />
-</p>
+![Focus app](https://img.shields.io/badge/Focus_App-For_Students-FACC15?style=flat-square&labelColor=0369A1)
+![Building](https://img.shields.io/badge/Status-Building-0369A1?style=flat-square&labelColor=FACC15)
 
 ### 🌐 NexDiv
-My web presence and home for the projects I'm building: [nexdiv.online](https://www.nexdiv.online)
+**My home on the web** for the projects I'm building → [nexdiv.online](https://www.nexdiv.online)
 
-<p>
-  <a href="https://www.nexdiv.online"><img src="https://img.shields.io/badge/Visit-nexdiv.online-0369A1?style=flat-square&logo=googlechrome&logoColor=FACC15" alt="Visit NexDiv" /></a>
-</p>
+[![Visit NexDiv](https://img.shields.io/badge/Visit-nexdiv.online-0369A1?style=flat-square&logo=googlechrome&logoColor=FACC15&labelColor=FACC15)](https://www.nexdiv.online)
 
-## 🔵 Tech stack
+## 🔵 Toolbox
 
-<p>
-  <img src="https://img.shields.io/badge/Web%20Development-FACC15?style=for-the-badge&logo=html5&logoColor=0369A1" alt="Web development" />
-  <img src="https://img.shields.io/badge/Android%20Development-0369A1?style=for-the-badge&logo=android&logoColor=FACC15" alt="Android development" />
-  <img src="https://img.shields.io/badge/AI%20Learning%20Tools-075985?style=for-the-badge&logoColor=FACC15" alt="AI-powered learning tools" />
-</p>
+<div align="center">
 
-## 🟡 Contact
+![Web](https://img.shields.io/badge/Web_Development-FACC15?style=for-the-badge&labelColor=0369A1)
+![Android](https://img.shields.io/badge/Android_Development-0369A1?style=for-the-badge&labelColor=FACC15)
+![AI](https://img.shields.io/badge/AI_Learning_Tools-075985?style=for-the-badge&labelColor=FACC15)
 
-- 🌐 Website: [https://www.nexdiv.online](https://www.nexdiv.online)
-- 🐙 GitHub: [@nafiziqbalnafu](https://github.com/nafiziqbalnafu)
-- 🏫 College: [Charghat Government Technical School and College](https://tsccharghat.rajshahi.gov.bd), Charghat, Rajshahi, Bangladesh
+</div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Thanks%20for%20visiting-FACC15?style=for-the-badge&logoColor=0369A1" alt="Thanks for visiting" />
-</p>
+## 🟡 Connect
+
+<div align="center">
+
+[![Website](https://img.shields.io/badge/Website-nexdiv.online-FACC15?style=for-the-badge&logo=googlechrome&logoColor=0369A1&labelColor=0369A1)](https://www.nexdiv.online)
+[![GitHub](https://img.shields.io/badge/GitHub-@nafiziqbalnafu-0369A1?style=for-the-badge&logo=github&logoColor=FACC15&labelColor=FACC15)](https://github.com/nafiziqbalnafu)
+[![College](https://img.shields.io/badge/College-Official_Site-075985?style=for-the-badge&logo=googlescholar&logoColor=FACC15&labelColor=FACC15)](https://tsccharghat.rajshahi.gov.bd)
+
+**Charghat Government Technical School and College, Charghat, Rajshahi, Bangladesh**
+
+⭐ *Thanks for stopping by — let's build something useful for students.*
+
+</div>
