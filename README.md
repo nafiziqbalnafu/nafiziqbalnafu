@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Nafiz Iqbal 👋
 
-<!--
-**fztech166-rgb/fztech166-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Nafiz Iqbal — Class 12 student, building Mukhostho AI & NexDiv, Bangladesh.
 
-Here are some ideas to get you started:
+I'm a student developer from Bagha, Rajshahi, Bangladesh, interested in building practical web and Android products for students.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 🎓 Class 12 student
+- 📍 Bagha, Rajshahi, Bangladesh
+- 💻 Web & Android developer
+- 🌱 Focused on building useful tools for Bangladeshi students
+
+## Projects
+
+### Mukhostho AI
+A focus app for Bangladeshi students, designed to help students stay focused and make better use of their study time.
+
+### NexDiv
+My web presence and home for the projects I'm building: [nexdiv.online](https://www.nexdiv.online)
+
+## Tech stack
+
+- Web development
+- Android development
+- AI-powered learning tools
+
+## Contact
+
+- 🌐 Website: [https://www.nexdiv.online](https://www.nexdiv.online)
+- 🐙 GitHub: [@fztech166-rgb](https://github.com/fztech166-rgb)
